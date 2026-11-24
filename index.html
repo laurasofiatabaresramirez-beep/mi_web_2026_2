@@ -3,10 +3,112 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Primera Web</title>
+    <title>Laura Beauty | Maquillaje y Tendencias</title>
+    <!-- Enlace a tu hoja de estilos CSS -->
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>¡Hola mundo! Esta es mi primera página web</h1>
+
+    <header class="cabecera">
+        <h1 class="cabecera__titulo">Laura Beauty Studio</h1>
+        <nav class="menu">
+            <ul class="menu__lista">
+                <li class="menu__item"><a href="#catalogo" class="menu__enlace">Catálogo</a></li>
+                <li class="menu__item"><a href="#blog" class="menu__enlace">Blog y Tips</a></li>
+                <li class="menu__item"><a href="#perfil" class="menu__enlace">Sobre Mí</a></li>
+                <li class="menu__item"><a href="#contacto" class="menu__enlace">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 2. CONTENIDO PRINCIPAL -->
+    <main class="principal">
+
+        <!-- SECCIÓN LIBRE: CATÁLOGO DE PRODUCTOS (Inspirado en Trendy) -->
+        <section id="catalogo" class="catalogo">
+            <h2 class="seccion__titulo">Nuestros Productos Estrella</h2>
+            <div class="catalogo__contenedor">
+                
+                <article class="producto">
+                    <img src="img/producto1.jpg" alt="Rubor Líquido" class="producto__imagen">
+                    <h3 class="producto__titulo">Rubor Líquido Soft Pinch</h3>
+                    <p class="producto__descripcion">Acabado natural y luminoso de larga duración para todo tipo de piel.</p>
+                    <p class="producto__precio">$45.000 COP</p>
+                </article>
+
+                <article class="producto">
+                    <img src="img/producto2.jpg" alt="Paleta de Sombras" class="producto__imagen">
+                    <h3 class="producto__titulo">Paleta Nude & Glam</h3>
+                    <p class="producto__descripcion">12 tonos altamente pigmentados entre mates aterciopelados y satinados.</p>
+                    <p class="producto__precio">$68.000 COP</p>
+                </article>
+
+                <article class="producto">
+                    <img src="img/producto3.jpg" alt="Labial Matte" class="producto__imagen">
+                    <h3 class="producto__titulo">Labial Velvet Matte</h3>
+                    <p class="producto__descripcion">Color intenso sin resecar tus labios, enriquecido con vitamina E.</p>
+                    <p class="producto__precio">$32.000 COP</p>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN NOTICIAS / BLOG (Inspirado en Vogue Belleza) -->
+        <section id="blog" class="blog">
+            <h2 class="seccion__titulo">Tendencias y Tips de Maquillaje</h2>
+            <div class="blog__contenedor">
+
+                <article class="noticia-blog">
+                    <h3 class="noticia-blog__titulo">Cómo lograr el efecto "Clean Girl" paso a paso</h3>
+                    <img src="img/blog1.jpg" alt="Maquillaje Clean Girl" class="noticia-blog__imagen">
+                    <p class="noticia-blog__resumen">Descubre los secretos para preparar tu piel y conseguir un acabado fresco, natural y radiante en menos de 15 minutos.</p>
+                    <a href="#" class="noticia-blog__enlace">Leer artículo completo</a>
+                </article>
+
+                <article class="noticia-blog">
+                    <h3 class="noticia-blog__titulo">Los 5 tonos de labiales que dominarán esta temporada</h3>
+                    <img src="img/blog2.jpg" alt="Tonos de labiales" class="noticia-blog__imagen">
+                    <p class="noticia-blog__resumen">Desde los rojos cereza hasta los tonos café noventeros: te contamos cómo combinarlos según tu subtono de piel.</p>
+                    <a href="#" class="noticia-blog__enlace">Leer artículo completo</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN PERFIL (Estilo Rare Beauty: minimalista, tonos suaves y foto redondeada) -->
+        <section id="perfil" class="perfil">
+            <div class="perfil__contenedor">
+                <div class="perfil__columna-foto">
+                    <img src="img/mi-foto.jpg" alt="Laura Sofía Tabares" class="perfil__imagen">
+                </div>
+                <div class="perfil__columna-info">
+                    <span class="perfil__etiqueta">SOBRE LA FUNDADORA</span>
+                    <h2 class="perfil__titulo">Belleza real, sin filtros</h2>
+                    <p class="perfil__texto">Hola, soy <strong>Laura Sofía Tabares</strong>, estudiante de Ingeniería en la Universidad Tecnológica de Pereira (UTP). Creé Laura Beauty Studio con una idea sencilla: el maquillaje debe resaltar quién eres, no esconderte.</p>
+                    <p class="perfil__texto">Aquí comparto mis reseñas más honestas, rutinas prácticas para el día a día y productos pensados para que te sientas cómoda en tu propia piel.</p>
+                    <a href="#catalogo" class="perfil__boton">Explorar favoritos</a>
+                </div>
+            </div>
+        </section>
+
+    <!-- 3. PIE DE PÁGINA OBLIGATORIO A DOS COLUMNAS (Inspirado en Sephora) -->
+    <footer id="contacto" class="pie">
+        <section class="pie__columna">
+            <h3 class="pie__titulo">Desarrolladora</h3>
+            <p class="pie__texto">Sitio web creado por Laura Sofía Tabares.</p>
+            <p class="pie__texto">Proyecto de Modelado de Software - UTP 2026.</p>
+            <a href="https://github.com/laurasofiatabaresramirez-beep" target="_blank" class="pie__enlace">Ver mi perfil de GitHub</a>
+        </section>
+
+        <section class="pie__columna">
+            <h3 class="pie__titulo">Contacto y Redes</h3>
+            <ul class="pie__lista">
+                <li><a href="mailto:laurasofiatabaresramirez@gmail.com" class="pie__enlace">laurasofiatabaresramirez@gmail.com</a></li>
+                <li><a href="#" class="pie__enlace">Instagram: @laurabeauty</a></li>
+                <li><a href="#" class="pie__enlace">TikTok: @laurabeauty</a></li>
+            </ul>
+        </section>
+    </footer>
+
 </body>
 </html>
-
