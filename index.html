@@ -3,109 +3,269 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Laura Beauty | Maquillaje y Tendencias</title>
-    <link:css rel="stylesheet" href="assets/CSS/style.css">
+    <title>Laura Beauty Studio | Inicio & Modelado de Software</title>
+    <!-- Vinculación a la hoja de estilos externa -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
 <body>
 
+    <!-- BARRA ANUNCIO SUPERIOR ESTILO TIENDA DE MAQUILLAJE -->
+    <div class="top-bar">
+        <p>🖤 Envío gratis por compras superiores a $100.000 COP | Productos 100% Originales</p>
+    </div>
+
+    <!-- 1. ENCABEZADO Y MENÚ DE NAVEGACIÓN (SIN PESTAÑAS DE CONTACTO NI SOBRE MÍ) -->
     <header class="cabecera">
-        <h1 class="cabecera__titulo">Laura Beauty Studio</h1>
+        <div class="cabecera__brand">
+            <h1 class="cabecera__titulo">Laura Beauty Studio</h1>
+            <p class="cabecera__subtitulo">Cosmetics, Skincare & Proyecto de Modelado de Software UTP</p>
+        </div>
+        
         <nav class="menu">
             <ul class="menu__lista">
-                <li class="menu__item"><a href="#catalogo" class="menu__enlace">Catálogo</a></li>
-                <li class="menu__item"><a href="#blog" class="menu__enlace">Blog y Tips</a></li>
-                <li class="menu__item"><a href="#perfil" class="menu__enlace">Sobre Mí</a></li>
-                <li class="menu__item"><a href="#contacto" class="menu__enlace">Contacto</a></li>
+                <li><a href="index.html" class="menu__enlace menu__enlace--activo">Inicio</a></li>
+                <li><a href="catalogo.html" class="menu__enlace">Catálogo</a></li>
+                <li><a href="lanzamientos.html" class="menu__enlace">Lanzamientos</a></li>
+                <li><a href="maquillaje.html" class="menu__enlace">Maquillaje</a></li>
+                <li><a href="skincare.html" class="menu__enlace">Skincare</a></li>
+                <li><a href="brochas.html" class="menu__enlace">Brochas</a></li>
+                <li><a href="esponjas.html" class="menu__enlace">Esponjas</a></li>
+                <li><a href="accesorios.html" class="menu__enlace">Accesorios</a></li>
+                <li><a href="capilar.html" class="menu__enlace">Capilar</a></li>
+                <li><a href="regalos.html" class="menu__enlace">Regalos</a></li>
+                <li><a href="blog.html" class="menu__enlace">Blog</a></li>
+                <li><a href="noticias.html" class="menu__enlace">Noticias</a></li>
             </ul>
         </nav>
+
+        <!-- BANNER PRINCIPAL TIPO MONTOC -->
+        <div class="cabecera__banner">
+            <img src="./assets/images/banner-principal.jpg" alt="Colección principal Laura Beauty Studio" class="cabecera__imagen">
+        </div>
     </header>
 
-    <!-- 2. CONTENIDO PRINCIPAL -->
+    <!-- 2. CONTENIDO PRINCIPAL EN PANTALLA ÚNICA -->
     <main class="principal">
 
-        <!-- SECCIÓN LIBRE: CATÁLOGO DE PRODUCTOS (Inspirado en Trendy) -->
-        <section id="catalogo" class="catalogo">
-            <h2 class="seccion__titulo">Nuestros Productos Estrella</h2>
-            <div class="catalogo__contenedor">
-                
-                <article class="producto">
-                    <img src="img/producto1.jpg" alt="Rubor Líquido" class="producto__imagen">
-                    <h3 class="producto__titulo">Rubor Líquido Soft Pinch</h3>
-                    <p class="producto__descripcion">Acabado natural y luminoso de larga duración para todo tipo de piel.</p>
-                    <p class="producto__precio">$45.000 COP</p>
+        <!-- BLOQUE VISUAL 1: ELIGE UNA CATEGORÍA (5 CÍRCULOS COMO EN LA REFERENCIA) -->
+        <section class="seccion categorias">
+            <h2 class="seccion__titulo">Elige una Categoría</h2>
+            <div class="categorias__contenedor">
+                <article class="categoria-item">
+                    <a href="maquillaje.html" class="categoria-item__enlace">
+                        <img src="./assets/images/cat-maquillaje.jpg" alt="Maquillaje" class="categoria-item__img">
+                        <h3 class="categoria-item__titulo">Maquillaje</h3>
+                    </a>
                 </article>
-
-                <article class="producto">
-                    <img src="img/producto2.jpg" alt="Paleta de Sombras" class="producto__imagen">
-                    <h3 class="producto__titulo">Paleta Nude & Glam</h3>
-                    <p class="producto__descripcion">12 tonos altamente pigmentados entre mates aterciopelados y satinados.</p>
-                    <p class="producto__precio">$68.000 COP</p>
+                <article class="categoria-item">
+                    <a href="skincare.html" class="categoria-item__enlace">
+                        <img src="./assets/images/cat-skincare.jpg" alt="Cuidado de la Piel" class="categoria-item__img">
+                        <h3 class="categoria-item__titulo">Cuidado de la Piel</h3>
+                    </a>
                 </article>
-
-                <article class="producto">
-                    <img src="img/producto3.jpg" alt="Labial Matte" class="producto__imagen">
-                    <h3 class="producto__titulo">Labial Velvet Matte</h3>
-                    <p class="producto__descripcion">Color intenso sin resecar tus labios, enriquecido con vitamina E.</p>
-                    <p class="producto__precio">$32.000 COP</p>
+                <article class="categoria-item">
+                    <a href="brochas.html" class="categoria-item__enlace">
+                        <img src="./assets/images/cat-brochas.jpg" alt="Brochas y Esponjas" class="categoria-item__img">
+                        <h3 class="categoria-item__titulo">Brochas y Esponjas</h3>
+                    </a>
                 </article>
-
+                <article class="categoria-item">
+                    <a href="accesorios.html" class="categoria-item__enlace">
+                        <img src="./assets/images/cat-accesorios.jpg" alt="Accesorios" class="categoria-item__img">
+                        <h3 class="categoria-item__titulo">Accesorios</h3>
+                    </a>
+                </article>
+                <article class="categoria-item">
+                    <a href="capilar.html" class="categoria-item__enlace">
+                        <img src="./assets/images/cat-capilar.jpg" alt="Capilar" class="categoria-item__img">
+                        <h3 class="categoria-item__titulo">Capilar</h3>
+                    </a>
+                </article>
             </div>
         </section>
 
-        <!-- SECCIÓN NOTICIAS / BLOG (Inspirado en Vogue Belleza) -->
-        <section id="blog" class="blog">
-            <h2 class="seccion__titulo">Tendencias y Tips de Maquillaje</h2>
-            <div class="blog__contenedor">
-
-                <article class="noticia-blog">
-                    <h3 class="noticia-blog__titulo">Cómo lograr el efecto "Clean Girl" paso a paso</h3>
-                    <img src="img/blog1.jpg" alt="Maquillaje Clean Girl" class="noticia-blog__imagen">
-                    <p class="noticia-blog__resumen">Descubre los secretos para preparar tu piel y conseguir un acabado fresco, natural y radiante en menos de 15 minutos.</p>
-                    <a href="#" class="noticia-blog__enlace">Leer artículo completo</a>
+        <!-- BLOQUE VISUAL 2: ¡DESCUBRE LO NUEVO DE TRENDY! (4 PRODUCTOS) -->
+        <section class="seccion nuevos-trendy">
+            <p class="seccion__subtexto">¡NUEVA COLECCIÓN!</p>
+            <h2 class="seccion__titulo">¡Descubre lo Nuevo de Trendy! ✨</h2>
+            
+            <div class="grid-cards">
+                <article class="card">
+                    <img src="./assets/images/base-aura.jpg" alt="Base Aura Trendy" class="card__img">
+                    <h3 class="card__titulo">Base Aura Trendy Ref.bpa2731</h3>
+                    <span class="card__precio">$30.000</span>
+                    <a href="maquillaje.html" class="card__boton">Agregar al carrito</a>
                 </article>
 
-                <article class="noticia-blog">
-                    <h3 class="noticia-blog__titulo">Los 5 tonos de labiales que dominarán esta temporada</h3>
-                    <img src="img/blog2.jpg" alt="Tonos de labiales" class="noticia-blog__imagen">
-                    <p class="noticia-blog__resumen">Desde los rojos cereza hasta los tonos café noventeros: te contamos cómo combinarlos según tu subtono de piel.</p>
-                    <a href="#" class="noticia-blog__enlace">Leer artículo completo</a>
+                <article class="card">
+                    <img src="./assets/images/gloss-forever.jpg" alt="Kit X6 Forever Glossy" class="card__img">
+                    <h3 class="card__titulo">Kit X6 Forever Glossy Ref.kfg1716</h3>
+                    <span class="card__precio">$25.000</span>
+                    <a href="maquillaje.html" class="card__boton">Agregar al carrito</a>
                 </article>
 
+                <article class="card">
+                    <img src="./assets/images/lip-oil.jpg" alt="Brillo Lip Oil Gacela" class="card__img">
+                    <h3 class="card__titulo">Brillo Lip Oil Gacela Ref.blo1215</h3>
+                    <span class="card__precio">$3.000</span>
+                    <a href="maquillaje.html" class="card__boton">Agregar al carrito</a>
+                </article>
+
+                <article class="card">
+                    <img src="./assets/images/delineador.jpg" alt="Delineador El Plumón" class="card__img">
+                    <h3 class="card__titulo">Delineador El Plumón Ref.dpn1611</h3>
+                    <span class="card__precio">$10.000</span>
+                    <a href="maquillaje.html" class="card__boton">Agregar al carrito</a>
+                </article>
             </div>
         </section>
 
-        <!-- SECCIÓN PERFIL (Estilo Rare Beauty: minimalista, tonos suaves y foto redondeada) -->
-        <section id="perfil" class="perfil">
-            <div class="perfil__contenedor">
-                <div class="perfil__columna-foto">
-                    <img src="img/mi-foto.jpg" alt="Laura Sofía Tabares" class="perfil__imagen">
+        <!-- BLOQUE VISUAL 3: 3 TARJETAS DESTACADAS Y BANNER PINK DAY 20% OFF -->
+        <section class="seccion promos-tienda">
+            <div class="grid-cards">
+                <article class="card card--promo">
+                    <img src="./assets/images/corrector-barbie.jpg" alt="Corrector Rosado Barbie Core" class="card__img">
+                    <h3 class="card__titulo">Corrector Rosado Barbie Core</h3>
+                    <p class="card__texto">Ilumina tu mirada y dale un toque de frescura a tu maquillaje con este corrector rosado claro.</p>
+                </article>
+
+                <article class="card card--promo">
+                    <img src="./assets/images/polvo-suelto.jpg" alt="Polvo Suelto Suave y Pequeño" class="card__img">
+                    <h3 class="card__titulo">Polvo Suelto Suave y Pequeño</h3>
+                    <p class="card__texto">El efecto filtro que tu maquillaje estaba esperando.</p>
+                </article>
+
+                <article class="card card--promo">
+                    <img src="./assets/images/parches-acne.jpg" alt="Parches Acné Bob Esponja" class="card__img">
+                    <h3 class="card__titulo">Parches Acné Bob Esponja</h3>
+                    <p class="card__texto">Dale un cuidado práctico a tu piel con los parches para acné Happy Clean.</p>
+                </article>
+            </div>
+
+            <div class="banner-promo">
+                <img src="./assets/images/banner-pink-day.jpg" alt="Pink Day 20% OFF en toda la tienda" class="banner-promo__imagen">
+            </div>
+        </section>
+
+        <!-- SECCIÓN 1: SOBRE MÍ (PERFIL INTEGRADO EN PANTALLA) -->
+        <section id="perfil" class="seccion perfil">
+            <h2 class="seccion__titulo">Sobre Mí</h2>
+            
+            <div class="perfil-box">
+                <img src="./assets/images/foto-perfil.jpg" alt="Fotografía de Laura Sofía Tabares Ramírez" class="perfil-box__img">
+                <div class="perfil-box__info">
+                    <h3 class="card__titulo">Laura Sofía Tabares Ramírez</h3>
+                    <p class="card__texto">
+                        Tengo 19 años y soy estudiante de 2.º semestre de Desarrollo de Software en la Universidad Tecnológica de Pereira (UTP). Actualmente trabajo en un call center y en mis tiempos libres me gusta ver películas y escuchar música.
+                    </p>
+                    <p class="card__texto">
+                        Este portal fue construido como proyecto para la asignatura de Modelado de Software (Clase del 26 de septiembre), aplicando maquetado semántico en HTML5, arquitectura BEM, Flexbox adaptativo y versionamiento con Git/GitHub.
+                    </p>
                 </div>
-                <div class="perfil__columna-info">
-                    <span class="perfil__etiqueta">SOBRE LA FUNDADORA</span>
-                    <h2 class="perfil__titulo">Belleza real, sin filtros</h2>
-                    <p class="perfil__texto">Hola, soy <strong>Laura Sofía Tabares</strong>, estudiante de Ingeniería en la Universidad Tecnológica de Pereira (UTP). Creé Laura Beauty Studio con una idea sencilla: el maquillaje debe resaltar quién eres, no esconderte.</p>
-                    <p class="perfil__texto">Aquí comparto mis reseñas más honestas, rutinas prácticas para el día a día y productos pensados para que te sientas cómoda en tu propia piel.</p>
-                    <a href="#catalogo" class="perfil__boton">Explorar favoritos</a>
-                </div>
             </div>
         </section>
 
-    <!-- 3. PIE DE PÁGINA OBLIGATORIO A DOS COLUMNAS (Inspirado en Sephora) -->
-    <footer id="contacto" class="pie">
-        <section class="pie__columna">
-            <h3 class="pie__titulo">Desarrolladora</h3>
-            <p class="pie__texto">Sitio web creado por Laura Sofía Tabares.</p>
-            <p class="pie__texto">Proyecto de Modelado de Software - UTP 2026.</p>
-            <a href="https://github.com/laurasofiatabaresramirez-beep" target="_blank" class="pie__enlace">Ver mi perfil de GitHub</a>
+        <!-- SECCIÓN 2: CONTACTO DIRECTO (INTEGRADO EN PANTALLA) -->
+        <section id="contacto" class="seccion contacto">
+            <h2 class="seccion__titulo">Información de Contacto</h2>
+            
+            <div class="grid-cards">
+                <article class="card">
+                    <h3 class="card__titulo">Contacto Directo</h3>
+                    <ul class="lista-contacto">
+                        <li><strong>Nombre:</strong> Laura Sofía Tabares Ramírez</li>
+                        <li><strong>Correo:</strong> laura sofia tabares ramirez</li>
+                        <li><strong>Teléfono / WhatsApp:</strong> <a href="https://wa.me/573126578401" target="_blank" rel="noopener noreferrer" class="lista-contacto__enlace">3126578401</a></li>
+                        <li><strong>Institución:</strong> Universidad Tecnológica de Pereira (UTP)</li>
+                        <li><strong>Ocupación:</strong> Estudiante & Agente de Call Center</li>
+                    </ul>
+                </article>
+            </div>
         </section>
 
-        <section class="pie__columna">
-            <h3 class="pie__titulo">Contacto y Redes</h3>
-            <ul class="pie__lista">
-                <li><a href="mailto:laurasofiatabaresramirez@gmail.com" class="pie__enlace">laurasofiatabaresramirez@gmail.com</a></li>
-                <li><a href="#" class="pie__enlace">Instagram: @laurabeauty</a></li>
-                <li><a href="#" class="pie__enlace">TikTok: @laurabeauty</a></li>
+        <!-- SECCIÓN 3: NOTICIAS DE TECNOLOGÍA & BELLEZA (CLASES DE SEPTIEMBRE) -->
+        <section id="noticias-inicio" class="seccion blog">
+            <h2 class="seccion__titulo">Noticias de Tecnología & Belleza</h2>
+            <p class="seccion__subtexto">Debates destacados en clase y novedades de la industria:</p>
+
+            <div class="grid-cards">
+                <article class="card">
+                    <img src="./assets/images/proyecto-web.jpg" alt="Agentes de IA y Ciberseguridad" class="card__img">
+                    <h3 class="card__titulo">Agentes Autónomos de IA & Ciberseguridad</h3>
+                    <p class="card__texto">Caso de estudio expuesto el 26 de septiembre sobre vulnerabilidades y agentes de inteligencia artificial autónomos.</p>
+                    <a href="noticias.html" class="card__boton">Leer Noticia Completa</a>
+                </article>
+
+                <article class="card">
+                    <img src="./assets/images/maquillaje-editorial.jpg" alt="Montoc en Colombiamoda 2026" class="card__img">
+                    <h3 class="card__titulo">Montoc: Maquilladores Oficiales de Colombiamoda</h3>
+                    <p class="card__texto">Despliegue de más de 40 maquilladores profesionales bajo la tendencia "Piel viva y belleza sin filtros".</p>
+                    <a href="noticias.html" class="card__boton">Leer Noticia Completa</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: SECCIÓN LIBRE - PRODUCTOS DESTACADOS -->
+        <section id="catalogo-inicio" class="seccion catalogo">
+            <h2 class="seccion__titulo">Sección Libre: Productos Favoritos</h2>
+            <p class="seccion__subtexto">Cosméticos destacados de nuestras marcas inspiradoras:</p>
+            
+            <div class="grid-cards">
+                <article class="card">
+                    <img src="./assets/images/base.jpg" alt="Base Bonita Ani-K Makeup" class="card__img">
+                    <h3 class="card__titulo">Base Bonita 2 en 1 - Ani-K</h3>
+                    <p class="card__texto">Base y corrector multiusos con acabado semi-mate y textura ligera.</p>
+                    <span class="card__precio">$30.800 COP</span>
+                    <a href="maquillaje.html" class="card__boton">Ver en Maquillaje</a>
+                </article>
+
+                <article class="card">
+                    <img src="./assets/images/labial.jpg" alt="Base Aura Trendy" class="card__img">
+                    <h3 class="card__titulo">Base Fluida Aura Trendy</h3>
+                    <p class="card__texto">Cobertura construible de acabado natural para un rostro radiante.</p>
+                    <span class="card__precio">$24.000 COP</span>
+                    <a href="maquillaje.html" class="card__boton">Ver en Maquillaje</a>
+                </article>
+
+                <article class="card">
+                    <img src="./assets/images/paleta.jpg" alt="Corrector Líquido 1st Scene Atenea" class="card__img">
+                    <h3 class="card__titulo">Corrector 1st Scene - Atenea</h3>
+                    <p class="card__texto">Alta cobertura e hidratación con efecto lifting para la zona de ojeras.</p>
+                    <span class="card__precio">$20.000 COP</span>
+                    <a href="maquillaje.html" class="card__boton">Ver en Maquillaje</a>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 3. PIE DE PÁGINA EN 2 COLUMNAS -->
+    <footer class="pie-pagina">
+        <!-- COLUMNA 1: CONTACTO Y DATOS PERSONALES -->
+        <div class="pie-pagina__columna">
+            <h3 class="pie-pagina__titulo">Información Académica & Contacto</h3>
+            <ul class="pie-pagina__lista">
+                <li><strong>Desarrolladora:</strong> Laura Sofía Tabares Ramírez</li>
+                <li><strong>Correo:</strong> laura sofia tabares ramirez</li>
+                <li><strong>Teléfono:</strong> 3126578401</li>
+                <li><strong>Programa:</strong> Tecnología en Desarrollo de Software (2.º Semestre)</li>
+                <li><strong>Institución:</strong> Universidad Tecnológica de Pereira (UTP)</li>
+                <li><strong>Empresa:</strong> Call Center</li>
             </ul>
-        </section>
+        </div>
+
+        <!-- COLUMNA 2: ENLACES DE INTERÉS (PÁGINAS DE MARCAS DE MAQUILLAJE) -->
+        <div class="pie-pagina__columna">
+            <h3 class="pie-pagina__titulo">Enlaces de Interés (Marcas de Maquillaje)</h3>
+            <ul class="pie-pagina__lista">
+                <li><a href="https://montoccosmetictools.com/" target="_blank" rel="noopener noreferrer" class="pie-pagina__enlace">Montoc Cosmetic Tools</a></li>
+                <li><a href="https://www.maquillajetrendyshop.com/" target="_blank" rel="noopener noreferrer" class="pie-pagina__enlace">Trendy Shop Colombia</a></li>
+                <li><a href="http://ateneaprofesional.com/" target="_blank" rel="noopener noreferrer" class="pie-pagina__enlace">Atenea Profesional</a></li>
+                <li><a href="https://anikmakeup.com/" target="_blank" rel="noopener noreferrer" class="pie-pagina__enlace">Ani-K Makeup Official</a></li>
+                <li><a href="https://opalomakeup.com/" target="_blank" rel="noopener noreferrer" class="pie-pagina__enlace">Ópalo Beauty Store</a></li>
+                <li><a href="https://www.rarebeauty.com/" target="_blank" rel="noopener noreferrer" class="pie-pagina__enlace">Rare Beauty by Selena Gomez</a></li>
+            </ul>
+        </div>
     </footer>
 
 </body>
